@@ -1,0 +1,5 @@
+(axp
+ (format axp 0)
+ (library-view "starter-parts" "lib:axiode-lib-starter kind:part" rows "")
+ (connectivity project)
+ (net-scope automatic))
