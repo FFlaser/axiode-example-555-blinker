@@ -43,12 +43,35 @@
   (lifecycle draft)
   (hash "1ab0815d9f3787f19f314bfacadb3e20"))
  (elem
+  (footprint "starter-c-0402-fp")
+  (path "lib/footprints/c-0402.axfp")
+  (upstream "axiode-lib-starter")
+  (lifecycle draft)
+  (hash "4d0cf7a0e454cb5b29fed248d946a830"))
+ (elem
   (footprint "starter-c-0603-fp")
   (path "lib/footprints/c-0603.axfp")
   (upstream "axiode-lib-starter")
-  (revision "70a26ca257168587d2686e23419de39ab87c118d")
   (lifecycle draft)
-  (hash "05fd147649918f53610d1d440697fa84"))
+  (hash "3ef1aca9a26f4a11e00bf074c7a0282a"))
+ (elem
+  (footprint "starter-c-0805-fp")
+  (path "lib/footprints/c-0805.axfp")
+  (upstream "axiode-lib-starter")
+  (lifecycle draft)
+  (hash "ec6b62b72a490f86088a5ff52381ed43"))
+ (elem
+  (footprint "starter-c-1206-fp")
+  (path "lib/footprints/c-1206.axfp")
+  (upstream "axiode-lib-starter")
+  (lifecycle draft)
+  (hash "ebfd02930fd2d1b10c12418b35f5e218"))
+ (elem
+  (footprint "starter-c-disc-d5.0-p5.00-fp")
+  (path "lib/footprints/c-disc-d5.0-p5.00.axfp")
+  (upstream "axiode-lib-starter")
+  (lifecycle draft)
+  (hash "3888d442ab4f922e4408f0d91187b2c3"))
  (elem
   (part "starter-capacitor-polarised-pt")
   (path "lib/parts/capacitor-polarised.axpart")
@@ -95,9 +118,26 @@
   (footprint "starter-led-0603-fp")
   (path "lib/footprints/led-0603.axfp")
   (upstream "axiode-lib-starter")
-  (revision "70a26ca257168587d2686e23419de39ab87c118d")
   (lifecycle draft)
-  (hash "7e8325092c5142d234baa09113b46b6f"))
+  (hash "8836599babf5e61b06e48bd1bb972596"))
+ (elem
+  (footprint "starter-led-0805-fp")
+  (path "lib/footprints/led-0805.axfp")
+  (upstream "axiode-lib-starter")
+  (lifecycle draft)
+  (hash "a7f8c887d1bac1f6b3347654a84655d7"))
+ (elem
+  (footprint "starter-led-d3.0-fp")
+  (path "lib/footprints/led-d3.0.axfp")
+  (upstream "axiode-lib-starter")
+  (lifecycle draft)
+  (hash "951bcf54c2bf6738c192d59e4a717eeb"))
+ (elem
+  (footprint "starter-led-d5.0-fp")
+  (path "lib/footprints/led-d5.0.axfp")
+  (upstream "axiode-lib-starter")
+  (lifecycle draft)
+  (hash "7d7d8382451963ed373c1131a91b80f8"))
  (elem
   (part "starter-led-pt")
   (path "lib/parts/led.axpart")
@@ -134,19 +174,23 @@
   (lifecycle draft)
   (hash "eba5b9730a1e3147696fc88aabad8424"))
  (elem
+  (footprint "starter-r-0402-fp")
+  (path "lib/footprints/r-0402.axfp")
+  (upstream "axiode-lib-starter")
+  (lifecycle draft)
+  (hash "b144cafea759597c4aeb96cd7d5ff89f"))
+ (elem
   (footprint "starter-r-0603-fp")
   (path "lib/footprints/r-0603.axfp")
   (upstream "axiode-lib-starter")
-  (revision "70a26ca257168587d2686e23419de39ab87c118d")
   (lifecycle draft)
-  (hash "303e41739d52f735f873f3dc51f6ed50"))
+  (hash "aff334d8e789d05ec64551741c9122ed"))
  (elem
   (footprint "starter-r-0805-fp")
   (path "lib/footprints/r-0805.axfp")
   (upstream "axiode-lib-starter")
-  (revision "70a26ca257168587d2686e23419de39ab87c118d")
   (lifecycle draft)
-  (hash "4ada7de74b2c8f0650bf560c4ac4addf"))
+  (hash "34462b6a64bb18fb88172df51b437230"))
  (elem
   (part "starter-r-10k-0603-pt")
   (path "lib/parts/r-10k-0603.axpart")
@@ -154,6 +198,12 @@
   (revision "70a26ca257168587d2686e23419de39ab87c118d")
   (lifecycle draft)
   (hash "46e59ea0008270d806d18ddf409769df"))
+ (elem
+  (footprint "starter-r-1206-fp")
+  (path "lib/footprints/r-1206.axfp")
+  (upstream "axiode-lib-starter")
+  (lifecycle draft)
+  (hash "d11a7f6e0d9004f8f75b66fa3617b077"))
  (elem
   (part "starter-r-68k-0603-pt")
   (path "lib/parts/r-68k-0603.axpart")
@@ -168,6 +218,12 @@
   (revision "70a26ca257168587d2686e23419de39ab87c118d")
   (lifecycle draft)
   (hash "a26b9b81e397e0a6f113308c5141e515"))
+ (elem
+  (footprint "starter-r-axial-0207-p10.16-fp")
+  (path "lib/footprints/r-axial-0207-p10.16.axfp")
+  (upstream "axiode-lib-starter")
+  (lifecycle draft)
+  (hash "45645f72fdae10d1c1ad082c75ccffde"))
  (elem
   (part "starter-resistor-pt")
   (path "lib/parts/resistor.axpart")
@@ -202,4 +258,32 @@
   (upstream "axiode-lib-starter")
   (revision "70a26ca257168587d2686e23419de39ab87c118d")
   (lifecycle draft)
-  (hash "a5424c130c44251ce79dcdb0e0278313")))
+  (hash "a5424c130c44251ce79dcdb0e0278313"))
+ (looks "starter-c-0402-fp"
+  (took "1:2a2e7f56f96c39f1"))
+ (looks "starter-c-0603-fp"
+  (took "1:719c91a7b2e4ff3b" "1:3396e4ee172859df"))
+ (looks "starter-c-0805-fp"
+  (took "1:4c9b6093f39492f6"))
+ (looks "starter-c-1206-fp"
+  (took "1:5254427cdd19a853"))
+ (looks "starter-c-disc-d5.0-p5.00-fp"
+  (took "1:e9d470ae05371cef"))
+ (looks "starter-led-0603-fp"
+  (took "1:2f8d3f1a6ce5d5bf" "1:8ce9936851ec06e4"))
+ (looks "starter-led-0805-fp"
+  (took "1:6fa4a913ae9bfdf0"))
+ (looks "starter-led-d3.0-fp"
+  (took "1:7bbac9819e5719f6"))
+ (looks "starter-led-d5.0-fp"
+  (took "1:a05386b2241efa50"))
+ (looks "starter-r-0402-fp"
+  (took "1:103d4a98dbfc8f4b"))
+ (looks "starter-r-0603-fp"
+  (took "1:a53eae8d728e8ff6" "1:5ee62f8378c1991d"))
+ (looks "starter-r-0805-fp"
+  (took "1:fd3551da604d00c7" "1:1affa447c60d4516"))
+ (looks "starter-r-1206-fp"
+  (took "1:63a29e9c9ab5c21b"))
+ (looks "starter-r-axial-0207-p10.16-fp"
+  (took "1:494e0ab144f1f68e")))
